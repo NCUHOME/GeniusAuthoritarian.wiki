@@ -47,3 +47,65 @@ Form:
     "msg": "身份校验失败，权限不足"
 }
 ```
+
+### 刷新 AccessToken
+
+POST `https://v.ncuos.com/api/v1/public/token/refresh`
+
+Form:
+
+| key       | type   | required | desc      |
+|-----------|--------|----------|-----------|
+| token     | string | √        | RefreshToken |
+
+成功：
+
+```json5
+{
+  "code": 0,
+  "data": {
+    "uid": 8
+    "payload": "example"
+  }
+}
+```
+
+失败：
+
+```json5
+{
+    "code": 5, // token 无效或过期对应 code 31，其他情况为调用端错误或 GeniusAuth 异常
+    "msg": "身份校验失败，权限不足"
+}
+```
+
+### 校验 AccessToken
+
+POST `https://v.ncuos.com/api/v1/public/token/refresh`
+
+Form:
+
+| key       | type   | required | desc      |
+|-----------|--------|----------|-----------|
+| token     | string | √        | AccessToken |
+
+成功：
+
+```json5
+{
+  "code": 0,
+  "data": {
+    "uid": 8
+    "payload": "example"
+  }
+}
+```
+
+失败：
+
+```json5
+{
+    "code": 5, // token 无效或过期对应 code 31，其他情况为调用端错误或 GeniusAuth 异常
+    "msg": "身份校验失败，权限不足"
+}
+```

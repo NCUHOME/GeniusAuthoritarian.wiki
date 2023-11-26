@@ -18,7 +18,7 @@ Form:
 | grantType     | string |√|授权类型，当前模式固定为 `refresh_token`|
 | clientIp  | string | x        | 客户端 ip  |
 |valid|int64|x|RefreshToken 有效时长，秒，默认最小值，7-30 天|
-|payload|any|x|自定义 payload，仅在 json 表单中有效，序列化后长度小于 60|
+|payload|string|x|自定义 payload，仅在 json 表单中有效，序列化后长度小于 60|
 
 成功：
 

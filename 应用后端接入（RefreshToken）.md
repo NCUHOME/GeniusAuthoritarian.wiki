@@ -81,7 +81,7 @@ Form:
 
 ### 校验 AccessToken
 
-POST `https://v.ncuos.com/api/v1/public/token/refresh`
+POST `https://v.ncuos.com/api/v1/public/token/access/verify`
 
 Form:
 

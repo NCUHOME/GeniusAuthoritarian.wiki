@@ -48,9 +48,19 @@ Form:
 }
 ```
 
+### 销毁 RefreshToken
+
+DELETE `https://v.ncuos.com/api/v1/public/token/refresh/`
+
+Form:
+
+| key       | type   | required | desc      |
+|-----------|--------|----------|-----------|
+| token     | string | √        | RefreshToken |
+
 ### 刷新 AccessToken
 
-POST `https://v.ncuos.com/api/v1/public/token/refresh`
+POST `https://v.ncuos.com/api/v1/public/token/refresh/`
 
 Form:
 

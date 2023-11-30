@@ -5,8 +5,8 @@
 配置文件 `/data/config.yaml`:
 
 ```yaml
-token: ... # SSH Server 密钥
-addr: ssh-grpc.ncuos.com:443 # GeniusAuth 的 SSH Server 专属 rpc 地址
+token: ... # SSH Server 认证 token
+addr: v.ncuos.com:443
 ```
 
 请使用密文创建配置并挂载而不是 bind-mount

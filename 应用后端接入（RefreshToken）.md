@@ -47,8 +47,8 @@ Form:
       "研发",
       "中心"
     ],
-    "refresh_token": "xxxx",
-    "access_token": "xxxx"
+    "refreshToken": "xxxx",
+    "accessToken": "xxxx"
   }
 }
 ```

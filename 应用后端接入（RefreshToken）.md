@@ -8,7 +8,7 @@ fmt.Sprintf("%s:%s:%s", "Your AppCode", "Your AppSecret", "Token in request")
 
 `Token in request` 是指签名的 rpc 中发送的 token，之后和 api 一样计算 sha256
 
-rpc 中仅包含使用和刷新 accessToken 的方法，不包含 refreshToken 签发
+rpc 中仅包含使用和刷新 accessToken 的全部方法，和销毁 refreshToken 等的部分方法
 
 ### RPC Proto And SDK
 
@@ -59,6 +59,30 @@ Form:
 {
     "code": 5,
     "msg": "身份校验失败，权限不足"
+}
+```
+
+### 修改 RefreshToken Payload
+
+PATCH `https://v.ncuos.com/api/v1/public/token/refresh/`
+
+Form:
+
+| key       | type   | required | desc      |
+|-----------|--------|----------|-----------|
+| token     | string | √        | RefreshToken |
+|payload|string|√||
+|accessToken|boolean|x|是否同时签发 AccessToken|
+
+成功：
+
+```json5
+{
+  "code": 0,
+  "data": {
+    "refreshToken": "xxxx",
+    "accessToken": "xxxx" // 是否存在取决于表单
+  }
 }
 ```
 

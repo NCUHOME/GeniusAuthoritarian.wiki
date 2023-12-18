@@ -174,3 +174,30 @@ Form:
     "msg": "身份校验失败，权限不足"
 }
 ```
+
+### 获取用户信息
+
+POST `https://v.ncuos.com/api/v1/public/token/access/user/info`
+
+Form:
+
+| key       | type   | required | desc      |
+|-----------|--------|----------|-----------|
+| token     | string | √        | AccessToken |
+
+成功：
+
+```json5
+{
+  "code": 0,
+  "data": {
+    "userID": 8,
+    "name": "孙翔宇",
+    "avatarUrl": "https://aaa.bbb.com/ccc.png",
+    "groups": [
+      "研发",
+      "中心"
+    ],
+  }
+}
+```

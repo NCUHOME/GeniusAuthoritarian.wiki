@@ -64,7 +64,7 @@ Form:
 
 ### 修改 RefreshToken Payload
 
-PATCH `https://v.ncuos.com/api/v1/public/token/refresh/`
+PATCH `https://v.ncuos.com/api/v1/app/token/refresh/`
 
 Form:
 
@@ -88,7 +88,7 @@ Form:
 
 ### 销毁 RefreshToken
 
-DELETE `https://v.ncuos.com/api/v1/public/token/refresh/`
+DELETE `https://v.ncuos.com/api/v1/app/token/refresh/`
 
 Form:
 
@@ -115,7 +115,7 @@ Form:
 
 ### 刷新 AccessToken
 
-POST `https://v.ncuos.com/api/v1/public/token/refresh/`
+POST `https://v.ncuos.com/api/v1/app/token/refresh/`
 
 Form:
 
@@ -146,7 +146,7 @@ Form:
 
 ### 校验 AccessToken
 
-POST `https://v.ncuos.com/api/v1/public/token/access/verify`
+POST `https://v.ncuos.com/api/v1/app/token/access/verify`
 
 Form:
 
@@ -177,7 +177,7 @@ Form:
 
 ### 获取用户信息
 
-POST `https://v.ncuos.com/api/v1/public/token/access/user/info`
+POST `https://v.ncuos.com/api/v1/app/token/access/user/info`
 
 Form:
 

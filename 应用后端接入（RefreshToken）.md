@@ -1,20 +1,20 @@
-## RPC
+## ~~RPC~~
 
-refreshToken rpc 使用了和 restful api 不一样的签名方式，请按如下代码拼接 SignStr
+~~refreshToken rpc 使用了和 restful api 不一样的签名方式，请按如下代码拼接 SignStr~~
 
 ```go
 fmt.Sprintf("%s:%s:%s", "Your AppCode", "Your AppSecret", "Token in request")
 ```
 
-`Token in request` 是指签名的 rpc 中发送的 token，之后和 api 一样计算 sha256
+~~`Token in request` 是指签名的 rpc 中发送的 token，之后和 api 一样计算 sha256~~
 
-rpc 中仅包含使用和刷新 accessToken 的全部方法，和销毁 refreshToken 等的部分方法
+~~rpc 中仅包含使用和刷新 accessToken 的全部方法，和销毁 refreshToken 等的部分方法~~
 
 ### RPC Proto And SDK
 
-Proto：[ncuhome/GeniusAuthoritarianProtos/refreshToken](https://github.com/ncuhome/GeniusAuthoritarianProtos/tree/main/refreshToken)
+Proto：[ncuhome/GeniusAuthoritarianProtos/refreshToken](https://github.com/ncuhome/GeniusAuthoritarianProtos/tree/main)
 
-Golang SDK: [ncuhome/GeniusAuthoritarianRefreshTokenRpc](https://github.com/ncuhome/GeniusAuthoritarianRefreshTokenRpc)
+~~Golang SDK: [ncuhome/GeniusAuthoritarianRefreshTokenRpc](https://github.com/ncuhome/GeniusAuthoritarianRefreshTokenRpc)~~
 
 ## API
 

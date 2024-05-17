@@ -141,16 +141,7 @@ func Auth() func(c *gin.Context) {
 	
 	return func(c *gin.Context) {		
 		claims, valid, err := parser.ParseAccessToken(c.GetHeader("Authorization"))
-		if err != nil {
-			if status.Code(err) == codes.Unauthenticated {
-                                // token invalid
-				c.Abort()
-				return
-			}
-                        // internal error
-			c.Abort()
-			return
-		} else if !valid {
+		if err != nil || !valid {
 			c.Abort()
 			return
 		}

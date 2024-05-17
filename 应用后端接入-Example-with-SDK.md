@@ -102,9 +102,11 @@ func RefreshToken(c *gin.Context) {
 	})
 	if err != nil {
 		if status.Code(err) == codes.Unauthenticated {
+			// token invalid
 			c.Abort()
 			return
 		}
+		// internal error
 		c.Abort()
 		return
 	}

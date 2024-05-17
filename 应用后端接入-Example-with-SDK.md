@@ -134,6 +134,7 @@ func Auth() func(c *gin.Context) {
 		log.Fatalln(err)
 	}
 	
+        // 可选，打印或上报连接异常
 	parser.OnError = func(err error) {
 		log.Println(err)
 	}

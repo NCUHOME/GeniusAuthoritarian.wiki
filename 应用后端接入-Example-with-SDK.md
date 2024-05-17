@@ -131,7 +131,7 @@ import (
 func Auth() func(c *gin.Context) {
 	parser, err := login.GeniusRpc.NewJwtParser()
 	if err != nil {
-		log.Fatalln(err)
+		panic(err)
 	}
 	
         // 可选，打印或上报连接异常
